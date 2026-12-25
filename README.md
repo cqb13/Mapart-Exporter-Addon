@@ -1,5 +1,8 @@
 # Mapart Exporter
 
+> [!IMPORTANT]
+> Mapart Exporter is being merged into [Numby Hack](https://github.com/cqb13/Numby-hack) and this repo is being archived. All future maintenance and updates will be made in Numby Hack.
+
 Easily save mapart as pngs
 
 [Find more cool addons here](https://www.meteoraddons.com/)
